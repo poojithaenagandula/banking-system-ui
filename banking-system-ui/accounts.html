@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BankPro - Accounts Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+            <!-- Left - Logo -->
+            <div class="nav-left">
+                <div class="logo">BankPro</div>
+            </div>
+
+            <!-- Center - Nav Links -->
+            <nav class="nav-center">
+                <ul>
+                    <li><a href="accounts.html">Accounts</a></li>
+                    <li><a href="transactions.html">Transactions</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right - Icons (search + profile) -->
+            <div class="nav-right">
+                <div class="icon-circle">🔍</div>
+                <div class="icon-circle">👤</div>
+            </div>
+        </div>
+
+        <!-- Banner -->
+        <section class="banner">
+            <div class="container banner-content">
+                <div class="banner-title">BankPro</div>
+                <div class="banner-subtitle">Manage Your Accounts</div>
+            </div>
+        </section>
+    </header>
+
+    <!-- MAIN ACCOUNT PAGE -->
+    <main class="container account-page">
+        <!-- ACCOUNT FILTERS SECTION (LEFT) -->
+        <aside class="filters">
+            <!-- Filter by Account Type -->
+            <div class="filter-block">
+                <div class="filter-title">Filter by Account Type</div>
+                <div class="filter-option">
+                    <input type="checkbox" id="savings">
+                    <label for="savings">Savings Account</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="current">
+                    <label for="current">Current Account</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="fd">
+                    <label for="fd">Fixed Deposit</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="salary">
+                    <label for="salary">Salary Account</label>
+                </div>
+            </div>
+
+            <!-- Filter by Status -->
+            <div class="filter-block">
+                <div class="filter-title">Filter by Status</div>
+                <div class="filter-option">
+                    <input type="radio" name="status" id="active">
+                    <label for="active">Active</label>
+                </div>
+                <div class="filter-option">
+                    <input type="radio" name="status" id="inactive">
+                    <label for="inactive">Inactive</label>
+                </div>
+            </div>
+
+            <!-- Search Account -->
+            <div class="filter-block">
+                <div class="filter-title">Search Account</div>
+                <div class="search-box">
+                    <input type="text" placeholder="Search by number or name">
+                </div>
+            </div>
+        </aside>
+
+        <!-- ACCOUNTS LIST SECTION (RIGHT) -->
+        <section class="accounts-list">
+            <h2 class="section-heading">Account Overview</h2>
+
+            <div class="account-grid">
+                <!-- Account Card 1 -->
+                <article class="account-card">
+                    <div class="account-name">POOJITHA E</div>
+                    <div class="account-number">A/C No: 1234 5678 4444</div>
+                    <div class="account-balance">Balance: ₹75,000.00</div>
+                    <span class="account-status status-active">ACTIVE</span>
+
+                    <button class="view-details-btn" onclick="location.href='transactions.html'">
+                        View Details
+                    </button>
+                </article>
+
+                <!-- Account Card 2 -->
+                <article class="account-card">
+                    <div class="account-name">Rahul</div>
+                    <div class="account-number">A/C No: 1122 3344 5566</div>
+                    <div class="account-balance">Balance: ₹1,20,500.75</div>
+                    <span class="account-status status-active">ACTIVE</span>
+
+                    <button class="view-details-btn" onclick="location.href='transactions.html'">
+                        View Details
+                    </button>
+                </article>
+
+                <!-- Account Card 3 -->
+                <article class="account-card">
+                    <div class="account-name">Ashwitha</div>
+                    <div class="account-number">A/C No: 9988 7766 5544</div>
+                    <div class="account-balance">Balance: ₹15,230.00</div>
+                    <span class="account-status status-inactive">INACTIVE</span>
+
+                    <button class="view-details-btn" onclick="location.href='transactions.html'">
+                        View Details
+                    </button>
+                </article>
+
+                <!-- Account Card 4 -->
+                <article class="account-card">
+                    <div class="account-name">Nagaraj</div>
+                    <div class="account-number">A/C No: 6677 8899 0011</div>
+                    <div class="account-balance">Balance: ₹2,50,000.00</div>
+                    <span class="account-status status-active">ACTIVE</span>
+
+                    <button class="view-details-btn" onclick="location.href='transactions.html'">
+                        View Details
+                    </button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- PARTNER BANKS SECTION -->
+    <section class="partner-section">
+        <div class="container">
+            <h2 class="section-heading">Partner Banks</h2>
+            <div class="partner-inner">
+                <div class="partner-logos">
+                    <div class="partner-logo">Alpha Bank</div>
+                    <div class="partner-logo">SecureFin</div>
+                    <div class="partner-logo">Unity Bank</div>
+                    <div class="partner-logo">TrustLine</div>
+                    <div class="partner-logo">CapitalPlus</div>
+
+                    <!-- duplicate logos for infinite scroll effect -->
+                    <div class="partner-logo">Alpha Bank</div>
+                    <div class="partner-logo">SecureFin</div>
+                    <div class="partner-logo">Unity Bank</div>
+                    <div class="partner-logo">TrustLine</div>
+                    <div class="partner-logo">CapitalPlus</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="newsletter">
+        <div class="container newsletter-box">
+            <div class="newsletter-text">
+                <h3>NEWSLETTER</h3>
+                <p>Get the latest banking updates, offers and security tips directly in your inbox.</p>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button type="button">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-heading">Our Services</h2>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <div class="service-title">Secure Banking</div>
+                    <div class="service-desc">
+                        Your money and data are protected with multi-layer security and strong encryption.
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎧</div>
+                    <div class="service-title">24x7 Support</div>
+                    <div class="service-desc">
+                        Our support team is available all the time to help with any banking queries.
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <div class="service-title">Fast Transactions</div>
+                    <div class="service-desc">
+                        Enjoy instant transfers, quick payments and real-time account updates.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo-box">BANKPRO</div>
+
+                <div class="footer-social">
+                    <span>f</span>
+                    <span>t</span>
+                    <span>▶</span>
+                    <span>in</span>
+                    <span>IG</span>
+                </div>
+
+                <div class="footer-contact">
+                    <div>Address: 123, FinTech Park, Hyderabad, India</div>
+                    <div>Phone: +91-98765-43210</div>
+                    <div>Email: support@bankpro.com</div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                © 2025 BankPro. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

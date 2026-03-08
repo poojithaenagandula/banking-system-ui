@@ -1,0 +1,600 @@
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #1f2933;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ---------- GLOBAL CONTAINERS ---------- */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ---------- HEADER + NAVBAR ---------- */
+header {
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+.nav-left .logo {
+    font-weight: bold;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.nav-center ul {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-center a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-center a:hover {
+    border-bottom: 2px solid #38bdf8;
+}
+
+.nav-right {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.2rem;
+}
+
+.icon-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid #38bdf8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ---------- BANNER ---------- */
+.banner {
+    background: linear-gradient(120deg, #0f172a, #1d4ed8);
+    padding: 3rem 0 4rem;
+}
+
+.banner-content {
+    color: #ffffff;
+}
+
+.banner-title {
+    font-size: 2.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.banner-subtitle {
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+    opacity: 0.9;
+}
+
+/* ---------- ACCOUNT PAGE LAYOUT ---------- */
+.account-page {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 1.5rem;
+    margin: 2rem auto;
+}
+
+/* ---------- FILTERS SECTION ---------- */
+.filters {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    position: sticky;
+    top: 1.5rem;
+    height: fit-content;
+}
+
+.filter-block + .filter-block {
+    margin-top: 1.5rem;
+}
+
+.filter-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    color: #6b7280;
+}
+
+.filter-option {
+    margin-bottom: 0.25rem;
+    font-size: 0.9rem;
+}
+
+.filter-option input {
+    margin-right: 0.35rem;
+}
+
+.search-box {
+    margin-top: 0.5rem;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 0.5rem 0.6rem;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 0.9rem;
+}
+
+/* ---------- ACCOUNTS LIST SECTION ---------- */
+.accounts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.section-heading {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.account-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.25rem;
+}
+
+/* Account Card */
+.account-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.account-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+}
+
+.account-name {
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    font-size: 1rem;
+}
+
+.account-number,
+.account-balance {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-bottom: 0.25rem;
+}
+
+.account-status {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+    display: inline-block;
+    margin-top: 0.3rem;
+}
+
+.status-active {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.status-inactive {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* View Details button - hidden until hover */
+.view-details-btn {
+    position: absolute;
+    bottom: 0.9rem;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.4rem 0.9rem;
+    font-size: 0.85rem;
+    border-radius: 999px;
+    border: none;
+    background-color: #1d4ed8;
+    color: #ffffff;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.account-card:hover .view-details-btn {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* ---------- PARTNER BANKS SLIDER ---------- */
+.partner-section {
+    background-color: #ffffff;
+    margin-top: 2rem;
+    padding: 1.5rem 0;
+}
+
+.partner-inner {
+    overflow: hidden;
+}
+
+.partner-logos {
+    display: flex;
+    gap: 2rem;
+    animation: slide-logos 15s linear infinite;
+}
+
+.partner-logo {
+    min-width: 120px;
+    height: 60px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background-color: #f9fafb;
+}
+
+/* keyframes for logos */
+@keyframes slide-logos {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ---------- NEWSLETTER SECTION ---------- */
+.newsletter {
+    margin: 2rem auto;
+}
+
+.newsletter-box {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 1.5rem 1.5rem;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.newsletter-text h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.newsletter-text p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.newsletter-form input {
+    padding: 0.5rem 0.7rem;
+    border-radius: 999px;
+    border: none;
+    min-width: 220px;
+}
+
+.newsletter-form button {
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+/* ---------- SERVICES SECTION ---------- */
+.services {
+    margin: 2rem auto 3rem;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.service-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem 1.25rem;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.07);
+}
+
+.service-icon {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+}
+
+.service-title {
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.service-desc {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background-color: #020617;
+    color: #e5e7eb;
+    padding: 1.8rem 0 1rem;
+}
+
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.footer-logo-box {
+    padding: 0.4rem 0.7rem;
+    border-radius: 8px;
+    border: 1px solid #38bdf8;
+    display: inline-block;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.footer-social span {
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    border: 1px solid #4b5563;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+.footer-contact {
+    font-size: 0.85rem;
+    color: #9ca3af;
+}
+
+.footer-bottom {
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    text-align: center;
+    color: #6b7280;
+}
+
+/* ---------- SINGLE ACCOUNT PAGE ---------- */
+.single-account-wrapper {
+    margin: 2rem auto 3rem;
+}
+
+.account-summary {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 1.5rem 1.5rem;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+.account-summary-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.account-summary-header h2 {
+    font-size: 1.2rem;
+}
+
+.account-summary-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+}
+
+.summary-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #6b7280;
+}
+
+.summary-value {
+    font-weight: 600;
+}
+
+.account-actions {
+    margin-top: 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.account-actions button {
+    padding: 0.4rem 0.9rem;
+    font-size: 0.85rem;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    background-color: #eff6ff;
+    cursor: pointer;
+}
+
+.account-actions button.download {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    border-color: #1d4ed8;
+}
+
+/* ---------- TRANSACTION TABLE ---------- */
+.transactions-table-wrapper {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 1.5rem 1.5rem;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+.transactions-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin-top: 0.75rem;
+}
+
+.transactions-table th,
+.transactions-table td {
+    border: 1px solid #e5e7eb;
+    padding: 0.6rem 0.5rem;
+    text-align: left;
+}
+
+.transactions-table th {
+    background-color: #f3f4f6;
+    font-weight: 600;
+}
+
+.transactions-table tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.transactions-table tr:hover {
+    background-color: #e0f2fe;
+}
+
+.badge {
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-success {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.badge-failed {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* ---------- OPTIONAL TRANSFER SECTION ---------- */
+.transfer-box {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 1.5rem 1.5rem;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    margin-bottom: 2rem;
+}
+
+.transfer-box h3 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.transfer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.75rem 1.5rem;
+}
+
+.transfer-grid label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #6b7280;
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.transfer-grid input {
+    width: 100%;
+    padding: 0.45rem 0.6rem;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+.transfer-submit {
+    margin-top: 0.8rem;
+}
+
+.transfer-submit button {
+    padding: 0.5rem 1.2rem;
+    border-radius: 999px;
+    border: none;
+    background-color: #22c55e;
+    color: #ffffff;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+    .account-page {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        position: static;
+        order: 2;
+    }
+}

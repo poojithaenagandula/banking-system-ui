@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BankPro - Account Details</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+            <!-- Left - Logo -->
+            <div class="nav-left">
+                <div class="logo">BankPro</div>
+            </div>
+
+            <!-- Center - Nav Links -->
+            <nav class="nav-center">
+                <ul>
+                    <li><a href="accounts.html">Accounts</a></li>
+                    <li><a href="transactions.html">Transactions</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right - Icons (search + profile) -->
+            <div class="nav-right">
+                <div class="icon-circle">🔍</div>
+                <div class="icon-circle">👤</div>
+            </div>
+        </div>
+
+        <!-- Banner -->
+        <section class="banner">
+            <div class="container banner-content">
+                <div class="banner-title">BankPro</div>
+                <div class="banner-subtitle">Account Details</div>
+            </div>
+        </section>
+    </header>
+
+    <!-- SINGLE ACCOUNT CONTENT -->
+    <main class="container single-account-wrapper">
+        <!-- SINGLE ACCOUNT INFO SECTION -->
+        <section class="account-summary">
+            <div class="account-summary-header">
+                <h2>Account Overview</h2>
+                <span class="account-status status-active">ACTIVE</span>
+            </div>
+
+            <div class="account-summary-details">
+                <div>
+                    <div class="summary-label">Account Holder</div>
+                    <div class="summary-value">POOJITHA E</div>
+                </div>
+                <div>
+                    <div class="summary-label">Account Number</div>
+                    <div class="summary-value">1234 5678 4444</div>
+                </div>
+                <div>
+                    <div class="summary-label">Account Type</div>
+                    <div class="summary-value">Savings Account</div>
+                </div>
+                <div>
+                    <div class="summary-label">Current Balance</div>
+                    <div class="summary-value">₹75,000.00</div>
+                </div>
+                <div>
+                    <div class="summary-label">Status</div>
+                    <div class="summary-value">Active</div>
+                </div>
+                <div>
+                    <div class="summary-label">Account Created</div>
+                    <div class="summary-value">2023-06-15</div>
+                </div>
+            </div>
+
+            <!-- STATIC ACTION BUTTONS -->
+            <div class="account-actions">
+                <button>Deposit</button>
+                <button>Withdraw</button>
+                <button>Transfer</button>
+                <button class="download">Download Statement</button>
+            </div>
+        </section>
+
+        <!-- TRANSACTION LIST SECTION -->
+        <section class="transactions-table-wrapper">
+            <h2 class="section-heading">Transaction History</h2>
+
+            <table class="transactions-table">
+                <thead>
+                    <tr>
+                        <th>Txn ID</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>TXN001</td>
+                        <td>DEPOSIT</td>
+                        <td>₹1,000.00</td>
+                        <td>2025-01-01</td>
+                        <td><span class="badge badge-success">SUCCESS</span></td>
+                    </tr>
+                    <tr>
+                        <td>TXN002</td>
+                        <td>WITHDRAW</td>
+                        <td>₹500.00</td>
+                        <td>2025-01-03</td>
+                        <td><span class="badge badge-success">SUCCESS</span></td>
+                    </tr>
+                    <tr>
+                        <td>TXN003</td>
+                        <td>TRANSFER</td>
+                        <td>₹200.00</td>
+                        <td>2025-01-05</td>
+                        <td><span class="badge badge-success">SUCCESS</span></td>
+                    </tr>
+                    <tr>
+                        <td>TXN004</td>
+                        <td>WITHDRAW</td>
+                        <td>₹1,500.00</td>
+                        <td>2025-01-08</td>
+                        <td><span class="badge badge-success">SUCCESS</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- OPTIONAL STATIC TRANSFER SECTION -->
+        <section class="transfer-box">
+            <h3>Quick Transfer (Static)</h3>
+            <div class="transfer-grid">
+                <div>
+                    <label for="to-account">To Account Number</label>
+                    <input type="text" id="to-account" placeholder="Enter account number">
+                </div>
+                <div>
+                    <label for="amount">Amount</label>
+                    <input type="number" id="amount" placeholder="Enter amount">
+                </div>
+                <div>
+                    <label for="remark">Remark</label>
+                    <input type="text" id="remark" placeholder="Optional note">
+                </div>
+            </div>
+            <div class="transfer-submit">
+                <button type="button">Transfer (Static)</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- PARTNER BANKS SECTION -->
+    <section class="partner-section">
+        <div class="container">
+            <h2 class="section-heading">Partner Banks</h2>
+            <div class="partner-inner">
+                <div class="partner-logos">
+                    <div class="partner-logo">Alpha Bank</div>
+                    <div class="partner-logo">SecureFin</div>
+                    <div class="partner-logo">Unity Bank</div>
+                    <div class="partner-logo">TrustLine</div>
+                    <div class="partner-logo">CapitalPlus</div>
+
+                    <!-- duplicate logos -->
+                    <div class="partner-logo">Alpha Bank</div>
+                    <div class="partner-logo">SecureFin</div>
+                    <div class="partner-logo">Unity Bank</div>
+                    <div class="partner-logo">TrustLine</div>
+                    <div class="partner-logo">CapitalPlus</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="newsletter">
+        <div class="container newsletter-box">
+            <div class="newsletter-text">
+                <h3>NEWSLETTER</h3>
+                <p>Stay updated with your account activity, offers and financial tips.</p>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button type="button">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-heading">Our Services</h2>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <div class="service-title">Secure Banking</div>
+                    <div class="service-desc">
+                        Strong authentication, fraud checks and continuous monitoring protect your money.
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎧</div>
+                    <div class="service-title">24x7 Support</div>
+                    <div class="service-desc">
+                        Reach out anytime via phone, email or chat for help with your transactions.
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <div class="service-title">Fast Transactions</div>
+                    <div class="service-desc">
+                        Experience near instant transfers between BankPro and partner banks.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo-box">BANKPRO</div>
+
+                <div class="footer-social">
+                    <span>f</span>
+                    <span>t</span>
+                    <span>▶</span>
+                    <span>in</span>
+                    <span>IG</span>
+                </div>
+
+                <div class="footer-contact">
+                    <div>Address: 123, FinTech Park, Hyderabad, India</div>
+                    <div>Phone: +91-98765-43210</div>
+                    <div>Email: support@bankpro.com</div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                © 2025 BankPro. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
